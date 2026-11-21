@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /admin
+Disallow: /account
+Disallow: /api/
+Disallow: /signin-with-chatgpt
+Disallow: /signout-with-chatgpt
+Disallow: /callback
+Disallow: /thanks
+Disallow: /preview-status
+Disallow: /404.html
+Disallow: /search-index.json
+Sitemap: https://agentindexed.com/sitemap.xml

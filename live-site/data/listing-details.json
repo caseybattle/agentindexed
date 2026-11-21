@@ -1,0 +1,2126 @@
+[
+ {
+  "slug": "activepieces",
+  "features": [
+   "Chat, agents, flows and tables in one workspace",
+   "770+ open-source integration pieces, plus calls to any API",
+   "Approval steps, audit logs, access control and secret managers"
+  ],
+  "use_cases": [
+   "Teams automating work across apps with AI agents and flows",
+   "Companies needing self-deployable, governed automation"
+  ],
+  "tags": [
+   "Workflow automation",
+   "Open source",
+   "No-code"
+  ],
+  "logo_url": "https://www.activepieces.com/favicon.svg",
+  "source": "https://www.activepieces.com"
+ },
+ {
+  "slug": "ada",
+  "features": [
+   "AI customer service agents across voice, email, chat, SMS and WhatsApp",
+   "Reasoning Engine layer with multi-layer safeguards",
+   "Developer toolkit with APIs, MCP and SDKs"
+  ],
+  "use_cases": [
+   "Enterprise CX teams automating support conversations",
+   "Omnichannel, multilingual customer service"
+  ],
+  "tags": [
+   "Customer support",
+   "Voice",
+   "Omnichannel"
+  ],
+  "logo_url": null,
+  "source": "https://www.ada.cx/platform"
+ },
+ {
+  "slug": "adobe-firefly-3",
+  "features": [
+   "Generate images, video and audio from prompts",
+   "30+ AI models available in one studio",
+   "Edit and refine generated content in the same workspace"
+  ],
+  "use_cases": [
+   "Designers and marketers producing visual content",
+   "Creators prototyping images and video from ideas"
+  ],
+  "tags": [
+   "Image generation",
+   "Video generation",
+   "Creative tools"
+  ],
+  "logo_url": "https://firefly.adobe.com/releases/fe9e160e00d7b66a85c5eb40ea14046a324e7f24/assets/fi_touch_icon_152-xdBkzuuu.png",
+  "source": "https://firefly.adobe.com"
+ },
+ {
+  "slug": "agency-swarm",
+  "features": [
+   "Built on the OpenAI Agents SDK and Responses API",
+   "Customizable agent roles with full control over prompts",
+   "Custom tools, error correction and agent-to-agent communication"
+  ],
+  "use_cases": [
+   "Python developers building multi-agent systems",
+   "Teams deploying agent agencies to production"
+  ],
+  "tags": [
+   "Agent orchestration",
+   "Open source",
+   "Python"
+  ],
+  "logo_url": "https://agency-swarm.ai/mintlify-assets/_mintlify/favicons/vrsenai/9MCkyVJCLviLeawC/_generated/favicon/apple-touch-icon.png",
+  "source": "https://agency-swarm.ai"
+ },
+ {
+  "slug": "agent-os",
+  "features": [
+   "Captures and maintains coding standards for AI agents",
+   "Discovers and documents standards from existing codebases",
+   "Spec-shaping questions run in plan mode"
+  ],
+  "use_cases": [
+   "Developers using Claude Code, Cursor or other coding agents",
+   "Teams aligning on spec-driven development"
+  ],
+  "tags": [
+   "Spec-driven development",
+   "Coding agents",
+   "Open source"
+  ],
+  "logo_url": "https://buildermethods.com/favicon/icon-192.png",
+  "source": "https://buildermethods.com/agent-os"
+ },
+ {
+  "slug": "agent-s2",
+  "features": [
+   "Operates real desktop GUIs by clicking, typing and scrolling",
+   "Takes tasks in plain English and reads the screen",
+   "Runs on macOS, Windows and Linux"
+  ],
+  "use_cases": [
+   "Researchers building computer-use agents",
+   "Developers automating desktop and web app tasks"
+  ],
+  "tags": [
+   "Computer use",
+   "Desktop automation",
+   "Open source"
+  ],
+  "logo_url": null,
+  "source": "https://github.com/simular-ai/Agent-S"
+ },
+ {
+  "slug": "agentage-memory",
+  "features": [
+   "One markdown memory shared across Claude, ChatGPT, Cursor and Claude Code",
+   "Connects through a single remote MCP endpoint",
+   "EU-hosted, with export at any time"
+  ],
+  "use_cases": [
+   "People switching between several AI tools daily",
+   "Keeping project context consistent across assistants"
+  ],
+  "tags": [
+   "Agent memory",
+   "MCP",
+   "Markdown"
+  ],
+  "logo_url": "https://agentage.io/apple-touch-icon.png",
+  "source": "https://agentage.io"
+ },
+ {
+  "slug": "agentdog",
+  "features": [
+   "Diagnostic guardrail models for AI agent safety and security",
+   "Taxonomy-guided diagnosis of risky agent trajectories",
+   "ATBench benchmarks for trajectory-level safety evaluation"
+  ],
+  "use_cases": [
+   "Researchers evaluating agent safety",
+   "Teams adding runtime safety monitoring to agents"
+  ],
+  "tags": [
+   "AI safety",
+   "Guardrails",
+   "Open source"
+  ],
+  "logo_url": null,
+  "source": "https://github.com/AI45Lab/AgentDoG"
+ },
+ {
+  "slug": "agentql",
+  "features": [
+   "Natural-language queries to locate web elements and data",
+   "SDK plus browser-based debugger",
+   "Self-healing queries and PDF parsing"
+  ],
+  "use_cases": [
+   "Developers extracting structured data from web pages",
+   "Building web automation for AI agents"
+  ],
+  "tags": [
+   "Web scraping",
+   "Browser automation",
+   "Playwright"
+  ],
+  "logo_url": "https://www.agentql.com/favicon/favicon.png",
+  "source": "https://www.agentql.com"
+ },
+ {
+  "slug": "agentscope",
+  "features": [
+   "Agent framework that relies on model reasoning and tool use",
+   "Team pipelines where a leader agent delegates to members",
+   "Realtime voice agents and model routing middleware"
+  ],
+  "use_cases": [
+   "Python developers building production agents",
+   "Teams building multi-agent and voice applications"
+  ],
+  "tags": [
+   "Agent framework",
+   "Open source",
+   "Python"
+  ],
+  "logo_url": null,
+  "source": "https://github.com/agentscope-ai/agentscope"
+ },
+ {
+  "slug": "agentset",
+  "features": [
+   "RAG with automatic source citations and metadata filters",
+   "Multimodal answers over images, graphs and tables",
+   "JavaScript and Python SDKs, 22+ file formats"
+  ],
+  "use_cases": [
+   "Developers building AI chat and search over documents",
+   "Teams needing reliable answers without RAG expertise"
+  ],
+  "tags": [
+   "RAG",
+   "Open source",
+   "Search"
+  ],
+  "logo_url": "https://agentset.ai/icons/apple-touch-icon.png",
+  "source": "https://agentset.ai"
+ },
+ {
+  "slug": "agenttrace",
+  "features": [
+   "Local TUI and reports for coding-agent session history",
+   "Reads Claude Code, Codex CLI, Cline, Aider and other logs",
+   "Flags slow tool calls, retry loops and stalls"
+  ],
+  "use_cases": [
+   "Developers tracking cost and tokens across coding agents",
+   "Diagnosing why an agent task ran slowly"
+  ],
+  "tags": [
+   "Coding agents",
+   "Observability",
+   "CLI"
+  ],
+  "logo_url": null,
+  "source": "https://github.com/luoyuctl/agenttrace"
+ },
+ {
+  "slug": "aider",
+  "features": [
+   "Edits code in your local Git repo with Git integration",
+   "Maps your codebase; works with cloud and local LLMs",
+   "Runs linting and tests; supports voice-to-code"
+  ],
+  "use_cases": [
+   "Developers pair programming with AI in the terminal",
+   "Making multi-file changes across existing repos"
+  ],
+  "tags": [
+   "AI pair programming",
+   "Terminal",
+   "Open source"
+  ],
+  "logo_url": "https://aider.chat/assets/icons/apple-touch-icon.png",
+  "source": "https://aider.chat"
+ },
+ {
+  "slug": "aionui",
+  "features": [
+   "Runs dozens of CLI agents, including Claude Code, in one app",
+   "Built-in agent with file access and approval steps",
+   "Cron scheduling plus remote access via WebUI and Telegram"
+  ],
+  "use_cases": [
+   "Users running several coding agents side by side",
+   "Automating tasks on your own computer 24/7"
+  ],
+  "tags": [
+   "Desktop app",
+   "Coding agents",
+   "Open source"
+  ],
+  "logo_url": "https://www.aionui.com/apple-touch-icon.png",
+  "source": "https://github.com/iOfficeAI/AionUi"
+ },
+ {
+  "slug": "airtop",
+  "features": [
+   "Turns plain-English descriptions into compiled agents",
+   "Automates websites and portals, including behind logins",
+   "Runs on schedules or triggers; broken runs self-heal"
+  ],
+  "use_cases": [
+   "Ops, sales and finance teams automating browser work",
+   "Workflows where APIs are missing or unreliable"
+  ],
+  "tags": [
+   "Browser automation",
+   "Workflow automation",
+   "No-code"
+  ],
+  "logo_url": null,
+  "source": "https://www.airtop.ai"
+ },
+ {
+  "slug": "anthropic-finance-agents",
+  "features": [
+   "Ten agent templates, e.g. pitchbooks, KYC screening, month-end close",
+   "Ships as Cowork and Claude Code plugins and Managed Agents cookbooks",
+   "Claude add-ins for Excel, PowerPoint and Word"
+  ],
+  "use_cases": [
+   "Banks, asset managers and insurers automating analyst work",
+   "Finance teams running Claude on their own data"
+  ],
+  "tags": [
+   "Financial services",
+   "Agent templates",
+   "Microsoft 365"
+  ],
+  "logo_url": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
+  "source": "https://www.anthropic.com/news/finance-agents"
+ },
+ {
+  "slug": "anthropic-sdk",
+  "features": [
+   "Python client for the Claude API Messages endpoint",
+   "Installs with pip install anthropic",
+   "Reads the API key from ANTHROPIC_API_KEY by default"
+  ],
+  "use_cases": [
+   "Python developers calling Claude from applications",
+   "Building agents and tools on the Claude API"
+  ],
+  "tags": [
+   "Python SDK",
+   "Claude API",
+   "Open source"
+  ],
+  "logo_url": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
+  "source": "https://github.com/anthropics/anthropic-sdk-python"
+ },
+ {
+  "slug": "aport-agent-guardrails",
+  "features": [
+   "Deterministic authorization checks before agent tool calls",
+   "Hooks for Cursor, Claude Code, LangChain, CrewAI and more",
+   "GitHub Repository Guard action for protected branches"
+  ],
+  "use_cases": [
+   "Teams limiting what coding agents can execute",
+   "Blocking prompt-injected actions before they run"
+  ],
+  "tags": [
+   "Guardrails",
+   "Agent security",
+   "Open source"
+  ],
+  "logo_url": null,
+  "source": "https://github.com/aporthq/aport-agent-guardrails"
+ },
+ {
+  "slug": "arize-ai",
+  "features": [
+   "Tracing, evaluation and experiments for AI agents",
+   "Open-source Phoenix and OpenInference standards",
+   "Alyx, an AI assistant for debugging agents"
+  ],
+  "use_cases": [
+   "AI engineers debugging and improving agents",
+   "Teams monitoring LLM apps in production"
+  ],
+  "tags": [
+   "Observability",
+   "Evaluation",
+   "Tracing"
+  ],
+  "logo_url": null,
+  "source": "https://arize.com"
+ },
+ {
+  "slug": "assembled",
+  "features": [
+   "Workforce management for support teams",
+   "AI agents and AI copilot for support conversations",
+   "Plans staffing across human and AI agents"
+  ],
+  "use_cases": [
+   "Support leaders planning staffing and schedules",
+   "Contact centers blending human agents with AI"
+  ],
+  "tags": [
+   "Workforce management",
+   "Customer support"
+  ],
+  "logo_url": null,
+  "source": "https://www.assembled.com"
+ },
+ {
+  "slug": "autogen",
+  "features": [
+   "Agents that call tools and MCP servers across many model providers",
+   "Graph-based workflows linking agents and functions",
+   "Harness agent with planning, compaction and memory"
+  ],
+  "use_cases": [
+   "Developers building agents in Python or .NET",
+   "Teams orchestrating multi-agent workflows"
+  ],
+  "tags": [
+   "Agent framework",
+   "Open source",
+   "Workflows"
+  ],
+  "logo_url": null,
+  "source": "https://learn.microsoft.com/en-us/agent-framework/overview/"
+ },
+ {
+  "slug": "aws-bedrock-agentcore",
+  "features": [
+   "Managed runtime for deploying agents on AWS",
+   "Gateway that connects agents to tools and APIs",
+   "Observability for debugging and optimizing agents"
+  ],
+  "use_cases": [
+   "Developers moving agents into production on AWS",
+   "Enterprises needing secure, governed agent hosting"
+  ],
+  "tags": [
+   "Agent hosting",
+   "AWS",
+   "Observability"
+  ],
+  "logo_url": null,
+  "source": "https://aws.amazon.com/bedrock/agentcore/"
+ },
+ {
+  "slug": "bolt-new",
+  "features": [
+   "Builds websites and apps from a text prompt",
+   "Built-in databases, user auth and hosting",
+   "Custom domains, analytics and SEO setup"
+  ],
+  "use_cases": [
+   "Founders and product managers prototyping apps",
+   "Marketers and agencies building sites quickly"
+  ],
+  "tags": [
+   "App builder",
+   "Vibe coding",
+   "Web development"
+  ],
+  "logo_url": "https://bolt.new/static/favicon.svg",
+  "source": "https://bolt.new"
+ },
+ {
+  "slug": "browser-use",
+  "features": [
+   "Open-source browser agents",
+   "Stealth cloud browsers billed per browser-hour",
+   "On-prem deployment, US and EU regions"
+  ],
+  "use_cases": [
+   "Developers building web agents",
+   "Automating web tasks such as shopping and form flows"
+  ],
+  "tags": [
+   "Browser automation",
+   "Open source",
+   "Python"
+  ],
+  "logo_url": "https://browser-use.com/apple-touch-icon.png",
+  "source": "https://browser-use.com"
+ },
+ {
+  "slug": "browserbase",
+  "features": [
+   "Cloud browsers for agents (browser-as-a-service)",
+   "Search API and Fetch API for web content",
+   "Session tooling for agents that get stuck"
+  ],
+  "use_cases": [
+   "Developers running web agents at scale",
+   "Teams automating sites without APIs"
+  ],
+  "tags": [
+   "Headless browsers",
+   "Browser automation",
+   "Web scraping"
+  ],
+  "logo_url": "https://www.browserbase.com/favicon.svg",
+  "source": "https://www.browserbase.com"
+ },
+ {
+  "slug": "chatgpt",
+  "features": [
+   "Chat for questions, writing and web search",
+   "Work mode creates docs, slides, spreadsheets and PDFs",
+   "Image generation and the Codex coding agent"
+  ],
+  "use_cases": [
+   "Everyday questions, learning and writing help",
+   "Producing work deliverables from connected apps"
+  ],
+  "tags": [
+   "AI assistant",
+   "Chatbot",
+   "Image generation"
+  ],
+  "logo_url": "https://chatgpt.com/cdn/assets/favicon-180x180.9e0103ce69.png",
+  "source": "https://chatgpt.com/overview/"
+ },
+ {
+  "slug": "chatgpt-deep-research",
+  "features": [
+   "Browses the web for multi-step research tasks",
+   "Uses reasoning to synthesize many online sources",
+   "Returns reports with citations"
+  ],
+  "use_cases": [
+   "Analysts researching complex topics",
+   "In-depth product and market comparisons"
+  ],
+  "tags": [
+   "Deep research",
+   "Web search",
+   "Citations"
+  ],
+  "logo_url": "https://openai.com/apple-icon.png",
+  "source": "https://openai.com/index/introducing-deep-research/"
+ },
+ {
+  "slug": "chroma",
+  "features": [
+   "Vector, sparse (BM25, SPLADE), full-text and regex search",
+   "Metadata filtering and multimodal retrieval",
+   "Apache 2.0; run locally, self-host or use Chroma Cloud"
+  ],
+  "use_cases": [
+   "Developers building RAG and agent memory",
+   "Code search and agentic search applications"
+  ],
+  "tags": [
+   "Vector database",
+   "Open source",
+   "Search"
+  ],
+  "logo_url": null,
+  "source": "https://www.trychroma.com"
+ },
+ {
+  "slug": "claude",
+  "features": [
+   "Hands off tasks and builds decks, spreadsheets and prototypes",
+   "Runs scheduled tasks",
+   "Connects to tools through connectors and extensions"
+  ],
+  "use_cases": [
+   "Knowledge workers drafting, analyzing and summarizing",
+   "Teams handing routine work to an assistant"
+  ],
+  "tags": [
+   "AI assistant",
+   "Chatbot",
+   "Writing"
+  ],
+  "logo_url": "https://claude.com/icon.png",
+  "source": "https://claude.com/product/overview"
+ },
+ {
+  "slug": "claude-agent-sdk",
+  "features": [
+   "Claude Code available as a library",
+   "Extend agents with custom tools",
+   "Built-in control and observability options"
+  ],
+  "use_cases": [
+   "Developers building production agents",
+   "Embedding agent loops in their own apps"
+  ],
+  "tags": [
+   "Agent SDK",
+   "Python SDK",
+   "TypeScript SDK"
+  ],
+  "logo_url": "https://claude.com/icon.png",
+  "source": "https://code.claude.com/docs/en/agent-sdk/overview"
+ },
+ {
+  "slug": "claude-code",
+  "features": [
+   "Understands your codebase, edits files and runs commands",
+   "Works in terminal, IDE, desktop and web; tasks from Slack",
+   "Code Review for PRs on Team and Enterprise plans"
+  ],
+  "use_cases": [
+   "Developers turning issues into PRs",
+   "Multi-hour refactors, migrations and codebase onboarding"
+  ],
+  "tags": [
+   "Coding agent",
+   "Terminal",
+   "Code review"
+  ],
+  "logo_url": "https://claude.com/icon.png",
+  "source": "https://claude.com/product/claude-code"
+ },
+ {
+  "slug": "claude-deep-research",
+  "features": [
+   "Multi-step searches across the web",
+   "Searches Google Workspace, including Docs",
+   "Delivers answers with citations"
+  ],
+  "use_cases": [
+   "Professionals researching across web and work files",
+   "Pulling answers from internal documents"
+  ],
+  "tags": [
+   "Deep research",
+   "Web search",
+   "Google Workspace"
+  ],
+  "logo_url": "https://www.anthropic.com/images/icons/apple-touch-icon.png",
+  "source": "https://www.anthropic.com/news/research"
+ },
+ {
+  "slug": "cline",
+  "features": [
+   "Plan and Act modes for coding tasks",
+   "Use any model, including on your own infrastructure",
+   "Extend with MCP, rules, skills and plugins"
+  ],
+  "use_cases": [
+   "Developers wanting an open-source coding agent",
+   "Teams connecting agents to Slack, Linear and CI"
+  ],
+  "tags": [
+   "Coding agent",
+   "Open source",
+   "MCP"
+  ],
+  "logo_url": "https://cline.bot/assets/branding/favicons/favicon-256x256.png",
+  "source": "https://cline.bot"
+ },
+ {
+  "slug": "coderabbit",
+  "features": [
+   "AI code review on pull requests",
+   "PR triage and explanations of changes",
+   "Continuous security monitoring of codebases"
+  ],
+  "use_cases": [
+   "Engineering teams reducing review load",
+   "Catching bugs and security issues before merge"
+  ],
+  "tags": [
+   "Code review",
+   "Pull requests",
+   "Security"
+  ],
+  "logo_url": "https://www.coderabbit.ai/apple-touch-icon.png?v=4",
+  "source": "https://www.coderabbit.ai"
+ },
+ {
+  "slug": "codex-cli",
+  "features": [
+   "Inspects, edits and runs code in your local repository",
+   "Choose model, reasoning effort and permissions",
+   "codex exec for scripts and CI pipelines"
+  ],
+  "use_cases": [
+   "Developers coding from the terminal",
+   "Automating repeatable coding work in CI"
+  ],
+  "tags": [
+   "Coding agent",
+   "Terminal",
+   "CLI"
+  ],
+  "logo_url": "https://openai.com/apple-icon.png",
+  "source": "https://developers.openai.com/codex/cli"
+ },
+ {
+  "slug": "codex-profiles",
+  "features": [
+   "macOS menu bar app for separate Codex profiles",
+   "Shows Codex CLI quota and reset times per profile",
+   "Binds project folders to profiles; includes a CLI"
+  ],
+  "use_cases": [
+   "Developers juggling personal, work and client accounts",
+   "Mac users running several Codex profiles"
+  ],
+  "tags": [
+   "macOS",
+   "Codex",
+   "Open source"
+  ],
+  "logo_url": null,
+  "source": "https://github.com/Ducksss/codex-profiles"
+ },
+ {
+  "slug": "cognee",
+  "features": [
+   "Persistent agent memory across sessions",
+   "Graph, vector and relational retrieval",
+   "Self-host, Docker, on-prem or Cognee Cloud"
+  ],
+  "use_cases": [
+   "Developers giving agents long-term memory",
+   "Teams building a shared knowledge base for agents"
+  ],
+  "tags": [
+   "Agent memory",
+   "Knowledge graph",
+   "Open source"
+  ],
+  "logo_url": "https://www.cognee.ai/favicon.ico",
+  "source": "https://www.cognee.ai"
+ },
+ {
+  "slug": "coze",
+  "features": [
+   "AI agent-based office platform",
+   "AI writing and slide (PPT) generation",
+   "Web development and AI design tools"
+  ],
+  "use_cases": [
+   "Users producing documents and slides with AI",
+   "Building simple web apps and designs with agents"
+  ],
+  "tags": [
+   "Agent builder",
+   "Productivity",
+   "No-code"
+  ],
+  "logo_url": "https://sf-coze-web-cdn.coze.com/obj/coze-web-sg/obric/coze/favicon.1970.png",
+  "source": "https://www.coze.com"
+ },
+ {
+  "slug": "crawl4ai",
+  "features": [
+   "Turns URLs into clean Markdown or structured JSON",
+   "Hosted API runs browsers and proxies",
+   "Apache-2.0 crawler you can run with Python or Docker"
+  ],
+  "use_cases": [
+   "RAG pipelines needing clean web content",
+   "Agents that scrape, extract or search the web"
+  ],
+  "tags": [
+   "Web scraping",
+   "Open source",
+   "Markdown"
+  ],
+  "logo_url": "https://crawl4ai.com/assets/logo.cc61ca8c.svg",
+  "source": "https://github.com/unclecode/crawl4ai"
+ },
+ {
+  "slug": "crewai",
+  "features": [
+   "Crews: role-based agents that collaborate",
+   "Flows: event-driven workflows with precise control",
+   "AMP suite adds tracing, governance and managed deployment"
+  ],
+  "use_cases": [
+   "Python developers building multi-agent workflows",
+   "Enterprises governing agent deployments"
+  ],
+  "tags": [
+   "Multi-agent",
+   "Open source",
+   "Python"
+  ],
+  "logo_url": null,
+  "source": "https://github.com/crewAIInc/crewAI"
+ },
+ {
+  "slug": "cursor",
+  "features": [
+   "AI code editor with autonomous coding agents",
+   "Agents run in parallel and in the background",
+   "Choice of frontier models per task"
+  ],
+  "use_cases": [
+   "Developers writing and refactoring code with AI",
+   "Teams handing tasks to AI agents from Slack"
+  ],
+  "tags": [
+   "Code editor",
+   "Coding agent",
+   "IDE"
+  ],
+  "logo_url": "https://cursor.com/marketing-static/icon-192x192-light.png",
+  "source": "https://cursor.com"
+ },
+ {
+  "slug": "decagon",
+  "features": [
+   "Build, optimize and scale AI customer service agents",
+   "Deploy one agent across channels",
+   "Agents updated as business needs change"
+  ],
+  "use_cases": [
+   "Enterprises automating customer support",
+   "Concierge-style service at scale"
+  ],
+  "tags": [
+   "Customer support",
+   "Enterprise"
+  ],
+  "logo_url": "https://decagon.ai/apple-touch-icon.png",
+  "source": "https://decagon.ai"
+ },
+ {
+  "slug": "deerflow",
+  "features": [
+   "Orchestrates sub-agents, memory and sandboxes",
+   "Extensible skills for research, coding and content",
+   "Open-source AIO Sandbox for code execution"
+  ],
+  "use_cases": [
+   "Deep research reports and data analysis",
+   "Developers building long-running agent tasks"
+  ],
+  "tags": [
+   "Deep research",
+   "Agent harness",
+   "Open source"
+  ],
+  "logo_url": null,
+  "source": "https://github.com/bytedance/deer-flow"
+ },
+ {
+  "slug": "devin",
+  "features": [
+   "Autonomous coding agent that tests end to end on its own computer",
+   "Keeps working in the cloud when your laptop is closed",
+   "Responds when you @Devin in team threads"
+  ],
+  "use_cases": [
+   "Engineering teams delegating tasks to merged PRs",
+   "Automating maintenance and issue fixes"
+  ],
+  "tags": [
+   "Coding agent",
+   "Cloud agents"
+  ],
+  "logo_url": "https://devin.ai/icon.png",
+  "source": "https://devin.ai"
+ },
+ {
+  "slug": "dia-browser",
+  "features": [
+   "AI assistant that reads across your open tabs",
+   "Turns scattered context into slides",
+   "Privacy controls managed by the user"
+  ],
+  "use_cases": [
+   "Knowledge workers researching in the browser",
+   "Summarizing and synthesizing web content"
+  ],
+  "tags": [
+   "AI browser",
+   "Productivity"
+  ],
+  "logo_url": "https://www.diabrowser.com/apple-touch-icon.png",
+  "source": "https://www.diabrowser.com"
+ },
+ {
+  "slug": "dify",
+  "features": [
+   "Visual workflows and agents with skills, tools and knowledge",
+   "Knowledge pipeline to prepare context for apps",
+   "Publish as app, API or tool; Cloud, Enterprise or Community"
+  ],
+  "use_cases": [
+   "Teams building and governing AI apps and agents",
+   "Self-hosting RAG and workflow apps"
+  ],
+  "tags": [
+   "Workflow builder",
+   "RAG",
+   "Open source"
+  ],
+  "logo_url": "https://dify.ai/favicon.svg",
+  "source": "https://dify.ai"
+ },
+ {
+  "slug": "dixa",
+  "features": [
+   "Unified conversations across channels in one workspace",
+   "Mim AI agent for customers and Copilot for staff",
+   "Routing, QA scoring and performance tracking"
+  ],
+  "use_cases": [
+   "Ecommerce brands running customer service",
+   "Support teams blending AI agents with human agents"
+  ],
+  "tags": [
+   "Customer support",
+   "Ecommerce",
+   "Helpdesk"
+  ],
+  "logo_url": null,
+  "source": "https://www.dixa.com"
+ },
+ {
+  "slug": "dynamics-365-copilot",
+  "features": [
+   "Copilot helps reps resolve issues faster",
+   "AI chatbots and conversational IVR",
+   "Real-time translation and sentiment-based routing"
+  ],
+  "use_cases": [
+   "Enterprise service teams on Dynamics 365",
+   "Contact centers automating self-service"
+  ],
+  "tags": [
+   "Customer service",
+   "Microsoft",
+   "CRM"
+  ],
+  "logo_url": null,
+  "source": "https://www.microsoft.com/en-us/dynamics-365/products/customer-service"
+ },
+ {
+  "slug": "e2b",
+  "features": [
+   "An isolated machine for every agent session",
+   "Run code, browse, use tools, pause and fork sandboxes",
+   "Run in E2B's cloud or your own AWS, GCP or Azure"
+  ],
+  "use_cases": [
+   "Developers giving agents a safe place to run code",
+   "Reinforcement learning and computer-use agents"
+  ],
+  "tags": [
+   "Sandboxes",
+   "Code execution",
+   "Open source"
+  ],
+  "logo_url": "https://e2b.dev/icon2.png",
+  "source": "https://e2b.dev"
+ },
+ {
+  "slug": "elevenagents",
+  "features": [
+   "Build, test and deploy voice and chat agents",
+   "Deploy on websites, apps and call centers",
+   "Integrations and configurable data hosting"
+  ],
+  "use_cases": [
+   "Support and sales teams automating calls",
+   "Businesses adding voice agents to apps"
+  ],
+  "tags": [
+   "Voice agents",
+   "Conversational AI",
+   "Call center"
+  ],
+  "logo_url": "https://elevenlabs.io/apple-icon.png",
+  "source": "https://elevenlabs.io/agents"
+ },
+ {
+  "slug": "elevenlabs-music",
+  "features": [
+   "Generates songs, vocals and instrumentals from text",
+   "Inpainting to edit sections of a track",
+   "Multilingual generation, cleared for commercial use"
+  ],
+  "use_cases": [
+   "Creators needing music for videos and content",
+   "Developers generating music through an API"
+  ],
+  "tags": [
+   "Music generation",
+   "Audio",
+   "Generative AI"
+  ],
+  "logo_url": "https://elevenlabs.io/apple-icon.png",
+  "source": "https://elevenlabs.io/music"
+ },
+ {
+  "slug": "fastagency",
+  "features": [
+   "Deploys AG2 (AutoGen) workflows to production",
+   "Same workflow runs as console or web app",
+   "Builds REST APIs and distributed setups"
+  ],
+  "use_cases": [
+   "Developers moving AG2 prototypes into production",
+   "Building chat web apps on multi-agent workflows"
+  ],
+  "tags": [
+   "AG2",
+   "Open source",
+   "Python"
+  ],
+  "logo_url": null,
+  "source": "https://github.com/ag2ai/fastagency"
+ },
+ {
+  "slug": "firecrawl",
+  "features": [
+   "Scrapes and crawls sites into LLM-ready data",
+   "Web search API for agents",
+   "Open source under AGPL"
+  ],
+  "use_cases": [
+   "Developers feeding web data to AI agents",
+   "RAG pipelines that need clean web content"
+  ],
+  "tags": [
+   "Web scraping",
+   "Open source",
+   "API"
+  ],
+  "logo_url": "https://www.firecrawl.dev/apple-touch-icon.png",
+  "source": "https://www.firecrawl.dev"
+ },
+ {
+  "slug": "gemini",
+  "features": [
+   "Help with writing, planning and brainstorming",
+   "Multimodal input including text, audio and images",
+   "Direct access to Google's latest AI models"
+  ],
+  "use_cases": [
+   "Everyday questions and drafting",
+   "Users in Google's ecosystem wanting an assistant"
+  ],
+  "tags": [
+   "AI assistant",
+   "Chatbot",
+   "Multimodal"
+  ],
+  "logo_url": "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png",
+  "source": "https://gemini.google/overview/"
+ },
+ {
+  "slug": "gemini-cli",
+  "features": [
+   "Query and edit large codebases from the terminal",
+   "Generate apps from images or PDFs",
+   "Automate complex workflows from the terminal"
+  ],
+  "use_cases": [
+   "Developers using Gemini models from the terminal",
+   "Paid-tier users automating coding workflows"
+  ],
+  "tags": [
+   "Coding agent",
+   "Terminal",
+   "Open source"
+  ],
+  "logo_url": "https://geminicli.com/icon.png",
+  "source": "https://geminicli.com"
+ },
+ {
+  "slug": "gemini-deep-research",
+  "features": [
+   "Turns a prompt into a multi-point research plan you can review",
+   "Browses hundreds of websites, plus Gmail, Drive and Chat if you allow it",
+   "Delivers multi-page reports, also as Audio Overviews or interactive Canvas content"
+  ],
+  "use_cases": [
+   "Students and professionals getting up to speed on a new topic fast",
+   "Market, competitor or literature research that would take hours by hand"
+  ],
+  "tags": [
+   "Deep research",
+   "Report generation",
+   "Google Workspace"
+  ],
+  "logo_url": "https://gemini.google/images/spark_4c.png",
+  "source": "https://gemini.google/overview/deep-research/"
+ },
+ {
+  "slug": "genspark",
+  "features": [
+   "Generates slides, docs, images, video, code and designs in one workspace",
+   "Answers plain-English data questions with live, auto-refreshing dashboards",
+   "Library of task-specific AI tools for writing, design, audio and video"
+  ],
+  "use_cases": [
+   "Knowledge workers producing decks, documents and visuals from a prompt",
+   "Teams building shareable data dashboards without writing SQL"
+  ],
+  "tags": [
+   "AI workspace",
+   "Slide generation",
+   "Content creation"
+  ],
+  "logo_url": "https://www.genspark.ai/apple-touch-icon.png",
+  "source": "https://www.genspark.ai"
+ },
+ {
+  "slug": "github-copilot",
+  "features": [
+   "Agent sessions started from a GitHub issue or pull request with repo context",
+   "Runs tasks in parallel and resumes them across app, CLI, editor and github.com",
+   "Copilot code review on pull requests, with follow-up fixes by the cloud agent"
+  ],
+  "use_cases": [
+   "Developers delegating bug fixes, features and refactors to an AI agent",
+   "Teams adding AI review to their GitHub pull request workflow"
+  ],
+  "tags": [
+   "Coding agent",
+   "Code review",
+   "IDE extension"
+  ],
+  "logo_url": "https://github.com/fluidicon.png",
+  "source": "https://github.com/features/copilot"
+ },
+ {
+  "slug": "google-adk",
+  "features": [
+   "Open-source framework with SDKs for Python, TypeScript, Go, Java and Kotlin",
+   "Graph workflows with routing, human input, retries and timeouts",
+   "Multi-agent systems with Gemini, Claude, OpenAI, Ollama or vLLM models"
+  ],
+  "use_cases": [
+   "Developers building and deploying multi-agent applications",
+   "Teams running agents on Google Cloud or their own infrastructure"
+  ],
+  "tags": [
+   "Agent framework",
+   "Open source",
+   "Python SDK"
+  ],
+  "logo_url": "https://adk.dev/assets/agent-development-kit.png",
+  "source": "https://adk.dev"
+ },
+ {
+  "slug": "google-veo-3-1",
+  "features": [
+   "Generates video with native audio, including dialogue and ambient sound",
+   "Improved prompt adherence and real-world physics for realistic clips",
+   "Available in the Gemini app, Google Flow and via API for developers"
+  ],
+  "use_cases": [
+   "Filmmakers and storytellers creating shots from text prompts",
+   "Developers adding video generation to their own products"
+  ],
+  "tags": [
+   "Video generation",
+   "Text-to-video",
+   "Audio"
+  ],
+  "logo_url": null,
+  "source": "https://deepmind.google/models/veo/"
+ },
+ {
+  "slug": "haystack",
+  "features": [
+   "Open-source Python framework for agents, retrieval, memory and tool use",
+   "Integrates with OpenAI, Anthropic, Mistral, Hugging Face, Pinecone and more",
+   "Serializable pipelines built for deployment with observability"
+  ],
+  "use_cases": [
+   "Developers building RAG and agentic applications in Python",
+   "Teams moving AI prototypes into production without vendor lock-in"
+  ],
+  "tags": [
+   "RAG",
+   "Open source",
+   "Python SDK"
+  ],
+  "logo_url": null,
+  "source": "https://haystack.deepset.ai"
+ },
+ {
+  "slug": "intercom-fin",
+  "features": [
+   "AI customer service agent that resolves support conversations",
+   "Runs on Intercom's own Apex models trained for customer service",
+   "Works across the customer journey, including regulated industries"
+  ],
+  "use_cases": [
+   "Support teams automating resolution of customer questions",
+   "Companies in software, retail, gaming and financial services"
+  ],
+  "tags": [
+   "Customer support",
+   "AI agent",
+   "Helpdesk"
+  ],
+  "logo_url": null,
+  "source": "https://fin.ai"
+ },
+ {
+  "slug": "jobfinder-ai",
+  "features": [
+   "Ranks open roles by fit against your CV",
+   "Submits applications on ATS, LinkedIn or company forms",
+   "Emails verified hiring managers from your own inbox, with follow-ups"
+  ],
+  "use_cases": [
+   "Job seekers who want applications to reach a real person",
+   "Candidates automating sourcing, applying and follow-up"
+  ],
+  "tags": [
+   "Job search",
+   "Application automation",
+   "Email outreach"
+  ],
+  "logo_url": "https://www.jobfinder-ai.com/apple-icon.png",
+  "source": "https://www.jobfinder-ai.com"
+ },
+ {
+  "slug": "jules",
+  "features": [
+   "Clones your GitHub repo into a cloud VM and proposes a plan before coding",
+   "Shows a diff for approval, then opens a pull request",
+   "Assign tasks from GitHub issues using the \"jules\" label"
+  ],
+  "use_cases": [
+   "Developers offloading bug fixes, version bumps and tests",
+   "Teams running many asynchronous coding tasks in parallel"
+  ],
+  "tags": [
+   "Coding agent",
+   "GitHub",
+   "Asynchronous"
+  ],
+  "logo_url": "https://jules.google/favicon.svg",
+  "source": "https://jules.google"
+ },
+ {
+  "slug": "kiro",
+  "features": [
+   "Spec-driven development with requirements analysis and bugfix specs",
+   "Agents plan, build, review and verify work locally or in the cloud",
+   "Available as IDE, CLI, web, mobile and Crew, with MCP server support"
+  ],
+  "use_cases": [
+   "Engineering teams turning backlog items into reviewed pull requests",
+   "Developers who want structured specs before AI writes code"
+  ],
+  "tags": [
+   "Coding agent",
+   "Spec-driven development",
+   "IDE"
+  ],
+  "logo_url": "https://kiro.dev/icon.svg?fe599162bb293ea0",
+  "source": "https://kiro.dev"
+ },
+ {
+  "slug": "langfuse",
+  "features": [
+   "Tracing for LLM calls and agents via SDKs or OpenTelemetry",
+   "Evaluations, cost and usage tracking from production data",
+   "AI Gateway that traces OpenAI and Anthropic calls without code changes"
+  ],
+  "use_cases": [
+   "Teams debugging and evaluating LLM apps and agents in production",
+   "Companies needing a self-hosted LLM observability platform"
+  ],
+  "tags": [
+   "LLM observability",
+   "Open source",
+   "Self-hosted"
+  ],
+  "logo_url": "https://langfuse.com/apple-touch-icon.png",
+  "source": "https://langfuse.com"
+ },
+ {
+  "slug": "langgraph",
+  "features": [
+   "Low-level orchestration for single, multi-agent and hierarchical flows",
+   "Human-in-the-loop checks to approve or steer agent actions",
+   "Built-in memory, durable execution and first-class streaming"
+  ],
+  "use_cases": [
+   "Developers building controllable, long-running agents",
+   "Teams needing approval steps and persistence in agent workflows"
+  ],
+  "tags": [
+   "Agent framework",
+   "Open source",
+   "Human-in-the-loop"
+  ],
+  "logo_url": null,
+  "source": "https://www.langchain.com/langgraph"
+ },
+ {
+  "slug": "langsmith",
+  "features": [
+   "Step-by-step tracing of agent runs to find latency, cost and quality issues",
+   "Native tracing for agent frameworks plus Python, TypeScript, Go and Java SDKs",
+   "Production monitoring with online evals and multi-turn thread views"
+  ],
+  "use_cases": [
+   "Teams debugging LLM apps and agents before and after launch",
+   "Engineers tracking cost, latency and quality of production agents"
+  ],
+  "tags": [
+   "LLM observability",
+   "Evaluation",
+   "Tracing"
+  ],
+  "logo_url": null,
+  "source": "https://www.langchain.com/langsmith/observability"
+ },
+ {
+  "slug": "langsmith-fleet",
+  "features": [
+   "Build agents from chat or templates, adding tools, channels and skills",
+   "Agents work inside Slack, Teams and Gmail",
+   "Tool-level approval rules with a central inbox to review actions"
+  ],
+  "use_cases": [
+   "Non-developers across a company building their own agents",
+   "IT teams wanting governance over company-wide agents"
+  ],
+  "tags": [
+   "No-code agents",
+   "Human-in-the-loop",
+   "Slack"
+  ],
+  "logo_url": null,
+  "source": "https://www.langchain.com/langsmith/fleet"
+ },
+ {
+  "slug": "letta",
+  "features": [
+   "Stateful agents with persistent memory that learn from experience",
+   "Letta Code: a self-improving coding agent installed via npm",
+   "Git-based context repositories for versioned agent memory"
+  ],
+  "use_cases": [
+   "Developers building agents that remember users across sessions",
+   "Researchers and teams exploring continual learning for agents"
+  ],
+  "tags": [
+   "Agent memory",
+   "Stateful agents",
+   "Coding agent"
+  ],
+  "logo_url": "https://www.letta.com/assets/images/webclip.png",
+  "source": "https://www.letta.com"
+ },
+ {
+  "slug": "lexisnexis-ai",
+  "features": [
+   "Drafts contracts, motions, briefs, complaints and client communications",
+   "Legal research grounded in LexisNexis content and your firm's knowledge",
+   "Built-in verification so results are traceable to sources"
+  ],
+  "use_cases": [
+   "Lawyers and legal teams doing research, analysis and drafting",
+   "Firms wanting AI grounded in authoritative legal content"
+  ],
+  "tags": [
+   "Legal research",
+   "Legal drafting",
+   "Citations"
+  ],
+  "logo_url": null,
+  "source": "https://www.lexisnexis.com/en-us/products/lexis-plus-protege.page"
+ },
+ {
+  "slug": "lindy",
+  "features": [
+   "AI assistant that works in Slack, email, text and your calendar",
+   "Daily briefs, lead replies and invoice or proposal follow-ups",
+   "3,000+ integrations plus MCP support"
+  ],
+  "use_cases": [
+   "Small businesses automating admin, sales follow-up and reporting",
+   "Teams delegating recurring email and CRM work"
+  ],
+  "tags": [
+   "Workflow automation",
+   "Email assistant",
+   "No-code agents"
+  ],
+  "logo_url": "https://www.lindy.ai/_sherpa/assets/static/lindy/69f7b166e16ce668638e689d_lindy-avatar-favicon.png",
+  "source": "https://www.lindy.ai"
+ },
+ {
+  "slug": "livekit-agents",
+  "features": [
+   "Adds Python or Node.js programs to LiveKit rooms as realtime participants",
+   "Provider-agnostic pipeline for speech, LLM and realtime media",
+   "Deploy to LiveKit Cloud with transcripts and traces, or self-host"
+  ],
+  "use_cases": [
+   "Developers building voice, video and telephony AI agents",
+   "Robotics and physical AI projects needing realtime media"
+  ],
+  "tags": [
+   "Voice AI",
+   "Realtime",
+   "Open source"
+  ],
+  "logo_url": "https://docs.livekit.io/images/livekit-apple-touch.png",
+  "source": "https://docs.livekit.io/agents/"
+ },
+ {
+  "slug": "llamaindex",
+  "features": [
+   "LlamaParse agentic OCR for complex tables, charts and images",
+   "Structured extraction of documents into defined schemas",
+   "Build and deploy end-to-end document agents"
+  ],
+  "use_cases": [
+   "Teams turning PDFs and scans into LLM-ready context",
+   "Enterprises automating document extraction workflows"
+  ],
+  "tags": [
+   "Document parsing",
+   "OCR",
+   "RAG"
+  ],
+  "logo_url": "https://www.llamaindex.ai/apple-touch-icon.png",
+  "source": "https://www.llamaindex.ai"
+ },
+ {
+  "slug": "lovable",
+  "features": [
+   "Builds web apps and sites from chat prompts and iterates through chat",
+   "Supabase integration for database, auth and storage",
+   "Two-way GitHub sync of the generated code"
+  ],
+  "use_cases": [
+   "Founders and non-developers prototyping full-stack web apps",
+   "Teams building landing pages, portals and internal tools quickly"
+  ],
+  "tags": [
+   "App builder",
+   "No-code",
+   "Supabase"
+  ],
+  "logo_url": null,
+  "source": "https://docs.lovable.dev/introduction"
+ },
+ {
+  "slug": "manus",
+  "features": [
+   "General agent that executes tasks: slides, websites, games, video, design",
+   "Wide Research for broad multi-source research tasks",
+   "Web, desktop and mobile apps, plus Slack integration and an API"
+  ],
+  "use_cases": [
+   "Individuals delegating multi-step research and content tasks",
+   "Teams automating workflows through an agent with API access"
+  ],
+  "tags": [
+   "General agent",
+   "Research",
+   "Slide generation"
+  ],
+  "logo_url": "https://manus.im/icon.png?icon.1k-e-nyr3k65n.png",
+  "source": "https://manus.im"
+ },
+ {
+  "slug": "mastra",
+  "features": [
+   "TypeScript framework for agents, workflows, memory and tools",
+   "MCP support plus built-in tracing, metrics, logs and evals",
+   "Mastra Factory and server for running long-lived agents"
+  ],
+  "use_cases": [
+   "TypeScript developers building AI agents and apps",
+   "Teams taking agents from prototype to production with observability"
+  ],
+  "tags": [
+   "Agent framework",
+   "TypeScript",
+   "Open source"
+  ],
+  "logo_url": "https://mastra.ai/favicon/new-brand/icon-512.png",
+  "source": "https://mastra.ai"
+ },
+ {
+  "slug": "mem0",
+  "features": [
+   "Memory layer that persists context across sessions and agents",
+   "Python and Node.js SDKs for adding and searching memories",
+   "Hosted API or drop-in integration with agent harnesses"
+  ],
+  "use_cases": [
+   "Developers personalizing AI assistants with long-term memory",
+   "Teams giving multiple agents shared, persistent context"
+  ],
+  "tags": [
+   "Agent memory",
+   "Python SDK",
+   "Personalization"
+  ],
+  "logo_url": null,
+  "source": "https://mem0.ai"
+ },
+ {
+  "slug": "n8n",
+  "features": [
+   "Visual workflow builder with AI agents and code when needed",
+   "500+ native integrations, any API via HTTP, agents via MCP",
+   "Self-host on-prem or with Docker, or use the hosted version"
+  ],
+  "use_cases": [
+   "Technical teams automating business processes with AI",
+   "Companies that need agent workflows on their own infrastructure"
+  ],
+  "tags": [
+   "Workflow automation",
+   "Self-hosted",
+   "Low-code"
+  ],
+  "logo_url": null,
+  "source": "https://n8n.io"
+ },
+ {
+  "slug": "nanoparse",
+  "features": [
+   "Converts any URL into clean Markdown",
+   "Litmus: 20 deterministic signals on authorship, freshness and paywalls",
+   "Pay-per-parse via x402, with a free monthly tier and no account"
+  ],
+  "use_cases": [
+   "AI agents that need clean, trustworthy web content",
+   "Developers checking whether a page is safe to cite or build on"
+  ],
+  "tags": [
+   "Web scraping",
+   "Markdown",
+   "Source verification"
+  ],
+  "logo_url": "https://nanoparse.app/brand/favicon-192.png",
+  "source": "https://nanoparse.app"
+ },
+ {
+  "slug": "notte",
+  "features": [
+   "Cloud browser sessions with live view and session replays",
+   "Browser agents, serverless browser functions and credential vaults",
+   "Compatible with Playwright, Puppeteer and CDP"
+  ],
+  "use_cases": [
+   "Developers running AI web automation in production",
+   "Teams automating logins and form-based workflows at scale"
+  ],
+  "tags": [
+   "Browser automation",
+   "Cloud browsers",
+   "Python SDK"
+  ],
+  "logo_url": "https://www.notte.cc/favicons/apple-touch-icon.png",
+  "source": "https://www.notte.cc"
+ },
+ {
+  "slug": "nuance-healthcare-ai",
+  "features": [
+   "AI clinical documentation from patient encounters",
+   "Surfaces clinical information and automates routine tasks",
+   "Role-based experiences for physicians, nurses and radiologists"
+  ],
+  "use_cases": [
+   "Clinicians reducing documentation time",
+   "Health systems standardizing AI across specialties and care settings"
+  ],
+  "tags": [
+   "Healthcare",
+   "Clinical documentation",
+   "Ambient AI"
+  ],
+  "logo_url": null,
+  "source": "https://www.microsoft.com/en-us/health-solutions/clinical-workflow/dragon-copilot"
+ },
+ {
+  "slug": "openai-agents-sdk",
+  "features": [
+   "Lightweight primitives: agents, handoffs, guardrails and sessions",
+   "Built-in tracing, MCP support and human-in-the-loop",
+   "Realtime and voice agents, plus sandboxed execution"
+  ],
+  "use_cases": [
+   "Python developers building multi-agent apps on OpenAI models",
+   "Teams needing traceable, guarded agent workflows"
+  ],
+  "tags": [
+   "Agent framework",
+   "Open source",
+   "Python SDK"
+  ],
+  "logo_url": "https://openai.github.io/openai-agents-python/images/favicon-platform.svg",
+  "source": "https://openai.github.io/openai-agents-python/"
+ },
+ {
+  "slug": "openhands",
+  "features": [
+   "Open-source coding agent platform under an MIT core license",
+   "Runs locally, in a cloud sandbox or inside your VPC with any model",
+   "Automations such as PR review and nightly security scans, plus an SDK"
+  ],
+  "use_cases": [
+   "Developers delegating end-to-end coding tasks",
+   "Enterprises self-hosting coding agents on large codebases"
+  ],
+  "tags": [
+   "Coding agent",
+   "Open source",
+   "Self-hosted"
+  ],
+  "logo_url": "https://www.openhands.dev/favicon.svg",
+  "source": "https://www.openhands.dev"
+ },
+ {
+  "slug": "openhuman",
+  "features": [
+   "Free, open-source personal AI desktop app for Mac, Windows and Linux",
+   "Memory engine that keeps and cites context from your work",
+   "Connects to apps via OAuth, MCP and skills; workflow engine for agents"
+  ],
+  "use_cases": [
+   "Individuals wanting a local personal AI across their apps",
+   "Users orchestrating several agents from one desktop app"
+  ],
+  "tags": [
+   "Personal assistant",
+   "Open source",
+   "Desktop app"
+  ],
+  "logo_url": "https://tinyhumans.ai/apple-touch-icon.png",
+  "source": "https://tinyhumans.ai/openhuman"
+ },
+ {
+  "slug": "perplexity-comet",
+  "features": [
+   "AI browser with a built-in assistant that automates web tasks",
+   "Researches, drafts email replies and compares sources",
+   "Available on Mac, Windows, iOS and Android"
+  ],
+  "use_cases": [
+   "People delegating everyday web tasks like shopping and travel planning",
+   "Students and professionals researching while they browse"
+  ],
+  "tags": [
+   "AI browser",
+   "Browser automation",
+   "Research"
+  ],
+  "logo_url": "https://www.perplexity.ai/apple-touch-icon.png",
+  "source": "https://www.perplexity.ai/comet"
+ },
+ {
+  "slug": "perplexity-personal-computer",
+  "features": [
+   "Operates native Mac apps like Messages, Mail, Notes, Finder and Slack",
+   "Searches, reads and writes files in folders you connect",
+   "Runs actions in a sandbox, with on-device approval for sensitive steps"
+  ],
+  "use_cases": [
+   "Mac users wanting one assistant for files, apps and the web",
+   "People running an always-on agent on a Mac mini, controlled from iPhone"
+  ],
+  "tags": [
+   "Computer use",
+   "Desktop agent",
+   "macOS"
+  ],
+  "logo_url": "https://www.perplexity.ai/apple-touch-icon.png",
+  "source": "https://www.perplexity.ai/personal-computer"
+ },
+ {
+  "slug": "perplexity-pro",
+  "features": [
+   "AI answer engine that searches the web in real time",
+   "Answers include citations to their sources",
+   "Free tier, with a paid Pro plan"
+  ],
+  "use_cases": [
+   "Anyone researching questions who wants sourced answers",
+   "Professionals replacing keyword search with conversational answers"
+  ],
+  "tags": [
+   "AI search",
+   "Citations",
+   "Research"
+  ],
+  "logo_url": "https://www.perplexity.ai/apple-touch-icon.png",
+  "source": "https://www.perplexity.ai"
+ },
+ {
+  "slug": "pinecone",
+  "features": [
+   "Managed vector database for search, upsert and rerank from one index",
+   "Nexus: compiles enterprise data into governed knowledge for agents",
+   "Plugin for Claude Code, Cursor and other agents, plus MCP and API"
+  ],
+  "use_cases": [
+   "Developers building RAG pipelines and semantic search",
+   "Enterprises giving agents governed access to company knowledge"
+  ],
+  "tags": [
+   "Vector database",
+   "RAG",
+   "Semantic search"
+  ],
+  "logo_url": null,
+  "source": "https://www.pinecone.io"
+ },
+ {
+  "slug": "pipecat",
+  "features": [
+   "Open-source Python framework for voice and multimodal agents",
+   "Swap speech, LLM and vision services from 200+ providers",
+   "Interruption handling, turn detection; WebRTC, SIP and PSTN transports"
+  ],
+  "use_cases": [
+   "Developers building realtime voice and video AI agents",
+   "Teams needing vendor-neutral voice agent infrastructure"
+  ],
+  "tags": [
+   "Voice AI",
+   "Open source",
+   "Python SDK"
+  ],
+  "logo_url": "https://www.pipecat.ai/icon.svg?icon.0mk42udpv-dac.svg",
+  "source": "https://www.pipecat.ai"
+ },
+ {
+  "slug": "polyai",
+  "features": [
+   "Enterprise voice agents running on PolyAI's own models",
+   "Dialog Studio: no-code to full-code agent building",
+   "Pre-built integrations, a Connect Portal and open APIs"
+  ],
+  "use_cases": [
+   "Enterprise contact centers automating customer calls",
+   "Brands deploying voice agents across channels"
+  ],
+  "tags": [
+   "Voice AI",
+   "Contact center",
+   "Customer service"
+  ],
+  "logo_url": "https://poly.ai/apple-touch-icon.png",
+  "source": "https://poly.ai"
+ },
+ {
+  "slug": "pr-agent",
+  "features": [
+   "Open-source agent that reviews, describes and improves pull requests",
+   "Works with GitHub, GitLab, Bitbucket, Azure DevOps and Gitea",
+   "Runs from Docker or the terminal with your own model key"
+  ],
+  "use_cases": [
+   "Developers adding automated PR review to their repos",
+   "Teams wanting a self-hosted code review agent"
+  ],
+  "tags": [
+   "Code review",
+   "Open source",
+   "Self-hosted"
+  ],
+  "logo_url": "https://docs.pr-agent.ai/img/favicon.svg",
+  "source": "https://docs.pr-agent.ai/"
+ },
+ {
+  "slug": "praisonai",
+  "features": [
+   "Open-source multi-agent framework",
+   "Runs agents on your own computers, including fully offline",
+   "Tests tasks before handing them to your own model, with rollback and logs"
+  ],
+  "use_cases": [
+   "Banks, insurers and hospitals keeping data in-house",
+   "Developers building multi-agent systems with an open-source framework"
+  ],
+  "tags": [
+   "Agent framework",
+   "Open source",
+   "Self-hosted"
+  ],
+  "logo_url": "https://praison.ai/icons/apple-touch-icon.png",
+  "source": "https://praison.ai"
+ },
+ {
+  "slug": "qodo",
+  "features": [
+   "Review agents that use full codebase context, your rules and PR history",
+   "Ranks open PRs by risk and impact for triage",
+   "Gives coding agents codebase context and reviews code as it is written"
+  ],
+  "use_cases": [
+   "Engineering teams reviewing AI-generated code at scale",
+   "Organizations enforcing coding standards across repositories"
+  ],
+  "tags": [
+   "Code review",
+   "AI code quality",
+   "IDE extension"
+  ],
+  "logo_url": "https://www.qodo.ai/wp-content/uploads/2025/03/qodo-fav-300x300.png",
+  "source": "https://www.qodo.ai"
+ },
+ {
+  "slug": "rasa",
+  "features": [
+   "Build customer-facing agents from a prompt, in the UI or in code",
+   "Runs agents on simulated voice and text conversations to evaluate them",
+   "Version comparison and conversation analysis to find what to fix"
+  ],
+  "use_cases": [
+   "Product teams building customer-facing chat and voice agents",
+   "Enterprises needing tested, controllable conversational AI"
+  ],
+  "tags": [
+   "Conversational AI",
+   "Voice AI",
+   "Customer service"
+  ],
+  "logo_url": null,
+  "source": "https://rasa.com"
+ },
+ {
+  "slug": "relevance-ai",
+  "features": [
+   "AI factories that run repeatable go-to-market work",
+   "Invent: an assistant that turns processes into automations",
+   "Tracks outcomes and revenue KPIs for each factory"
+  ],
+  "use_cases": [
+   "Sales and marketing teams automating inbound and outbound work",
+   "RevOps teams scaling repetitive revenue tasks"
+  ],
+  "tags": [
+   "Sales automation",
+   "No-code agents",
+   "GTM"
+  ],
+  "logo_url": "https://cdn.relevanceai.com/images/favicon-256x256.png",
+  "source": "https://relevanceai.com"
+ },
+ {
+  "slug": "replit-agent",
+  "features": [
+   "Builds apps and websites from a chat description",
+   "Tests its own work in a browser and fixes issues",
+   "Built-in database and auth, plus Stripe and OpenAI integrations"
+  ],
+  "use_cases": [
+   "Non-developers building production apps without coding",
+   "Developers prototyping and publishing full-stack apps fast"
+  ],
+  "tags": [
+   "App builder",
+   "No-code",
+   "Hosting"
+  ],
+  "logo_url": null,
+  "source": "https://replit.com/products/agent"
+ },
+ {
+  "slug": "retell-ai",
+  "features": [
+   "Build, test and deploy AI voice agents for inbound and outbound calls",
+   "Qualifies leads, books appointments and updates your CRM",
+   "Transfers to a human with context when needed"
+  ],
+  "use_cases": [
+   "Contact centers automating routine phone calls",
+   "Clinics and businesses handling scheduling by phone"
+  ],
+  "tags": [
+   "Voice AI",
+   "Contact center",
+   "Telephony"
+  ],
+  "logo_url": null,
+  "source": "https://www.retellai.com"
+ },
+ {
+  "slug": "salesforce-einstein",
+  "features": [
+   "Prebuilt agents for sales, service, HR and IT with Salesforce context",
+   "Long-horizon runtime for multi-day work with human oversight",
+   "Multi-agent orchestration and Agent Optimizer for tuning"
+  ],
+  "use_cases": [
+   "Salesforce customers automating service and sales workflows",
+   "Enterprises deploying employee and customer-facing agents"
+  ],
+  "tags": [
+   "CRM",
+   "Customer service",
+   "Enterprise agents"
+  ],
+  "logo_url": null,
+  "source": "https://www.salesforce.com/agentforce/"
+ },
+ {
+  "slug": "servicenow-ai-agents",
+  "features": [
+   "AI Agent Orchestrator coordinates teams of agents on shared goals",
+   "AI Agent Studio builds agents and guardrails in natural language",
+   "Runs on the ServiceNow platform across IT, HR and customer workflows"
+  ],
+  "use_cases": [
+   "ServiceNow customers automating IT and service workflows",
+   "Enterprises managing the lifecycle of many agents centrally"
+  ],
+  "tags": [
+   "IT service management",
+   "Enterprise agents",
+   "Agent orchestration"
+  ],
+  "logo_url": null,
+  "source": "https://www.servicenow.com/products/ai-agents.html"
+ },
+ {
+  "slug": "sierra",
+  "features": [
+   "Build agents with or without engineering, from SOPs via Ghostwriter",
+   "One agent across chat, SMS, WhatsApp, email, voice and ChatGPT",
+   "Outcome-based pricing"
+  ],
+  "use_cases": [
+   "Consumer brands automating customer service",
+   "Companies using AI agents to drive retention and revenue"
+  ],
+  "tags": [
+   "Customer service",
+   "Conversational AI",
+   "Voice AI"
+  ],
+  "logo_url": "https://sierra.ai/apple-icon.png",
+  "source": "https://sierra.ai"
+ },
+ {
+  "slug": "sim",
+  "features": [
+   "Open-source workspace to build agents visually, by chat or in code",
+   "280+ integrations and every major LLM",
+   "Permission groups, spend limits and self-hosting"
+  ],
+  "use_cases": [
+   "Companies building and governing agents across teams",
+   "Teams that want an open-source, self-hosted agent builder"
+  ],
+  "tags": [
+   "Workflow automation",
+   "Open source",
+   "Self-hosted"
+  ],
+  "logo_url": "https://www.sim.ai/favicon/android-chrome-192x192.png",
+  "source": "https://www.sim.ai"
+ },
+ {
+  "slug": "skyvern",
+  "features": [
+   "Automates browser workflows with AI instead of brittle selectors",
+   "Handles logins with 2FA/TOTP and solves CAPTCHAs natively",
+   "Data extraction and form filling across any website"
+  ],
+  "use_cases": [
+   "Teams automating portal logins, invoice downloads and forms",
+   "Developers building open-source browser automation"
+  ],
+  "tags": [
+   "Browser automation",
+   "Open source",
+   "RPA"
+  ],
+  "logo_url": "https://www.skyvern.com/apple-touch-icon.png",
+  "source": "https://www.skyvern.com"
+ },
+ {
+  "slug": "sourcegraph-cody",
+  "features": [
+   "Chat, code completions, edits and custom prompts",
+   "Pulls context from local and remote codebases via Sourcegraph search",
+   "Extensions for VS Code, JetBrains, Visual Studio, plus web and CLI"
+  ],
+  "use_cases": [
+   "Enterprise developers working across large codebases",
+   "Teams on Sourcegraph Enterprise wanting codebase-aware AI"
+  ],
+  "tags": [
+   "Coding assistant",
+   "Code search",
+   "IDE extension"
+  ],
+  "logo_url": "https://sourcegraph.com/docs/icon.svg?icon.24pqlc06a_6hx.svg",
+  "source": "https://sourcegraph.com/docs/cody"
+ },
+ {
+  "slug": "stable-audio",
+  "features": [
+   "Text-to-audio for sound effects and full tracks up to six minutes",
+   "Edit a segment, rework part of a song or extend a composition",
+   "Models trained on licensed data; API and open-weight Small/Medium models"
+  ],
+  "use_cases": [
+   "Musicians and sound designers creating and iterating on audio",
+   "Developers adding music generation via API"
+  ],
+  "tags": [
+   "Music generation",
+   "Text-to-audio",
+   "Sound effects"
+  ],
+  "logo_url": "https://stableaudio.com/apple-touch-icon.png",
+  "source": "https://stability.ai/stable-audio"
+ },
+ {
+  "slug": "swe-agent",
+  "features": [
+   "Lets a language model use tools to fix issues in real GitHub repos",
+   "Configured by a single YAML file; simple and hackable for research",
+   "Supports custom tools and multimodal GitHub issues"
+  ],
+  "use_cases": [
+   "Researchers studying autonomous software engineering agents",
+   "Developers running an open-source agent on coding benchmarks"
+  ],
+  "tags": [
+   "Coding agent",
+   "Open source",
+   "Research"
+  ],
+  "logo_url": null,
+  "source": "https://swe-agent.com/latest/"
+ },
+ {
+  "slug": "temporal",
+  "features": [
+   "Durable execution: workflows capture state and resume after failures",
+   "Native SDKs to write workflows in languages you already use",
+   "Open source, run locally or on Temporal Cloud"
+  ],
+  "use_cases": [
+   "Developers building reliable long-running AI agents and pipelines",
+   "Teams handling payments, orders or infrastructure workflows"
+  ],
+  "tags": [
+   "Durable execution",
+   "Open source",
+   "Workflow orchestration"
+  ],
+  "logo_url": "https://temporal.io/apple-touch-icon.png",
+  "source": "https://temporal.io"
+ },
+ {
+  "slug": "v0-by-vercel",
+  "features": [
+   "Generates full-stack web apps from prompts and publishes them live",
+   "GitHub sync and one-click deploy to Vercel",
+   "Design mode with visual controls, templates and design systems"
+  ],
+  "use_cases": [
+   "Developers and designers prototyping web apps and UI",
+   "Teams shipping landing pages and dashboards quickly"
+  ],
+  "tags": [
+   "App builder",
+   "UI generation",
+   "Next.js"
+  ],
+  "logo_url": "https://v0.app/assets/apple-icon.png",
+  "source": "https://v0.app"
+ },
+ {
+  "slug": "vapi",
+  "features": [
+   "Developer platform to build, test and deploy voice agents",
+   "Configure voice, conversation flow, telephony and integrations",
+   "Real-time call monitoring to improve agents over time"
+  ],
+  "use_cases": [
+   "Developers building voice agents for support and scheduling",
+   "Companies automating inbound and outbound phone calls"
+  ],
+  "tags": [
+   "Voice AI",
+   "Telephony",
+   "API"
+  ],
+  "logo_url": "https://vapi.ai/apple-icon.png?apple-icon.09ry4e6-9jbfq.png",
+  "source": "https://vapi.ai"
+ },
+ {
+  "slug": "westlaw-ai-assisted-research",
+  "features": [
+   "AI-Assisted Research answers legal research questions",
+   "Deep Research agentic AI for multi-step legal analysis",
+   "KeyCite citation checks and AI Jurisdictional Surveys"
+  ],
+  "use_cases": [
+   "Lawyers and legal researchers using Westlaw",
+   "Litigation teams building case strategy from research"
+  ],
+  "tags": [
+   "Legal research",
+   "Citations",
+   "Deep research"
+  ],
+  "logo_url": null,
+  "source": "https://legal.thomsonreuters.com/en/westlaw"
+ },
+ {
+  "slug": "zapier-agents",
+  "features": [
+   "Build agents with Zapier Copilot that act across 9,000+ apps",
+   "Add company knowledge from docs, FAQs and links",
+   "Runs on command or on a schedule, with activity monitoring"
+  ],
+  "use_cases": [
+   "Business teams delegating repetitive cross-app work",
+   "Existing Zapier users adding AI agents to automations"
+  ],
+  "tags": [
+   "Workflow automation",
+   "No-code agents",
+   "Integrations"
+  ],
+  "logo_url": null,
+  "source": "https://zapier.com/agents"
+ },
+ {
+  "slug": "zendesk-ai",
+  "features": [
+   "AI agents that resolve customer issues autonomously on any channel",
+   "Copilot assistant for human service agents",
+   "Automatic quality scoring of human and AI conversations"
+  ],
+  "use_cases": [
+   "Customer service teams automating ticket resolution",
+   "Employee service and contact center teams on Zendesk"
+  ],
+  "tags": [
+   "Customer support",
+   "Helpdesk",
+   "AI agent"
+  ],
+  "logo_url": null,
+  "source": "https://www.zendesk.com/service/ai/"
+ }
+]
