@@ -5,4 +5,7 @@
 - New 7-step type scale, 44px tap targets, consistent spacing, owner bar hidden from visitors, duplicate cards and sponsor slots removed.
 - Copy rewritten (pricing, submit, about, legal), 11-question FAQ, designed 404, /contact/, favicon, OG images, pagination fixes.
 - hello@agentindexed.com live (Namecheap forwarding) and used site-wide; badges removed pending the co-founder list.
-- In progress: AgentDock and Amazon Bedrock Agents removals (114 -> 112), richer listing pages, privacy rewrite, checkout styling.
+- AgentDock and Amazon Bedrock Agents removed (114 -> 112, 301 to /agents/).
+- Every listing page gets sourced "Key features" and "Best for" sections and accurate tags (no "Cloud"/"Multi-Agent" filler); 72 official logos hosted at /assets/logos/.
+- Privacy page rewritten (discloses Google Analytics, Stripe), checkout styled, "Notable agents" hand-picked, open-source listings labelled, empty search, category headings and Sim badge fixed, dead Microsoft Agent Framework link fixed.
+- agentindexed.vercel.app retired: every page 308-redirects here (lead API kept).
