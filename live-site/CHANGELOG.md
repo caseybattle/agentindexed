@@ -1,5 +1,10 @@
 # Live site changelog
 
+## 2026-11-22
+- Redesign back to navy with indigo/violet/cyan (globe recoloured); builder sections: "Listed alongside" logo strip, "Building an agent?" benefits, downloadable badge, Recently added, 13 category tiles, claim box on every listing.
+- Search matches makers and aliases (vercel, openai, google, windsurf, roo code, vertex ai, autogen...).
+- 111 sourced listings added (112 -> 223). Devin notes Windsurf -> Devin Desktop; Codex CLI renamed Codex; PR-Agent moved to The-PR-Agent; Sourcegraph Cody Enterprise only. Popular chips no longer overlap.
+
 ## 2026-11-21
 - Homepage hero: 3D Agent Constellation (three.js 0.128, all 112 agents in 13 category clusters) fills the right side; matching agents light up as visitors type in search; stacks under the search on phones. Shipped by the ChatGPT Sites builder.
 - Full audit; 35 fake, discontinued or non-agent listings removed (301 to /agents/), 9 renamed, 69 corrected, 28 well-known agents added (121 -> 114).
