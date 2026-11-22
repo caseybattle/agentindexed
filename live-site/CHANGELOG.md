@@ -1,6 +1,7 @@
 # Live site changelog
 
 ## 2026-11-22
+- Colors reverted to the black + green system (violet/cyan was a misread, not requested); all content changes kept.
 - Redesign back to navy with indigo/violet/cyan (globe recoloured); builder sections: "Listed alongside" logo strip, "Building an agent?" benefits, downloadable badge, Recently added, 13 category tiles, claim box on every listing.
 - Search matches makers and aliases (vercel, openai, google, windsurf, roo code, vertex ai, autogen...).
 - 111 sourced listings added (112 -> 223). Devin notes Windsurf -> Devin Desktop; Codex CLI renamed Codex; PR-Agent moved to The-PR-Agent; Sourcegraph Cody Enterprise only. Popular chips no longer overlap.

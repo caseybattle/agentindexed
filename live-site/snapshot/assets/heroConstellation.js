@@ -23,7 +23,7 @@ function mulberry32(a){return function(){a|=0;a=a+0x6D2B79F5|0;let t=Math.imul(a
 function fib(i,n){const y=1-(i+.5)/n*2, r=Math.sqrt(1-y*y), t=i*2.399963229728653;return new THREE.Vector3(Math.cos(t)*r,y,Math.sin(t)*r);}
 function glowTex(){const c=document.createElement('canvas');c.width=c.height=64;const g=c.getContext('2d');const gr=g.createRadialGradient(32,32,0,32,32,32);gr.addColorStop(0,'rgba(255,255,255,1)');gr.addColorStop(.25,'rgba(255,255,255,.55)');gr.addColorStop(1,'rgba(255,255,255,0)');g.fillStyle=gr;g.fillRect(0,0,64,64);return new THREE.CanvasTexture(c);}
 function mkRenderer(canvas){const r=new THREE.WebGLRenderer({canvas,antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio||1,2));r.setClearColor(0,0);return r;}
-function labelPool(el,n){const out=[];for(let i=0;i<n;i++){const d=document.createElement('span');d.className='lbl';d.style.cssText='position:absolute;left:0;top:0;white-space:nowrap;font:500 12px ui-monospace,Consolas,monospace;color:#eef;padding:3px 8px;border-radius:999px;border:1px solid '+colorA+'73;background:rgba(10,13,26,.82);transition:opacity .25s;will-change:transform';d.style.opacity=0;el.appendChild(d);out.push({el:d,txt:'',cls:''});}return out;}
+function labelPool(el,n){const out=[];for(let i=0;i<n;i++){const d=document.createElement('span');d.className='lbl';d.style.cssText='position:absolute;left:0;top:0;white-space:nowrap;font:500 12px ui-monospace,Consolas,monospace;color:#eef;padding:3px 8px;border-radius:999px;border:1px solid '+colorA+'73;background:rgba(6,10,8,.72);transition:opacity .25s;will-change:transform';d.style.opacity=0;el.appendChild(d);out.push({el:d,txt:'',cls:''});}return out;}
 function setLabel(L,txt,cls,x,y,op){ if(L.txt!==txt){L.el.innerHTML=txt;L.txt=txt;} if(L.cls!==cls){L.el.className='lbl'+(cls?' '+cls:'');L.el.style.color=cls==='hub'?colorB:'#eef';L.el.style.fontSize=cls==='hub'?'12px':'12px';L.cls=cls;} L.el.style.transform=`translate(${x.toFixed(1)}px,${y.toFixed(1)}px) translate(-50%,-160%)`; L.el.style.opacity=op; }
 const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
 const wrapPi=a=>{while(a>Math.PI)a-=2*Math.PI;while(a<-Math.PI)a+=2*Math.PI;return a;};
@@ -57,7 +57,7 @@ function Constellation(canvas,lblEl){
         vHi=aHi;vMix=aMix;vDust=aDust;vBack=clamp((-mv.z-4.6)/3.2,0.0,1.0);}`,
     fragmentShader:`uniform vec3 uColA;uniform vec3 uColB;uniform float uDim;varying float vHi;varying float vMix;varying float vDust;varying float vBack;
       void main(){vec2 c=gl_PointCoord-0.5;float d=length(c);if(d>0.5)discard;float core=smoothstep(0.5,0.0,d);float glow=pow(core,1.7);
-        vec3 violet=vec3(0.545,0.361,0.965);vec3 col=vMix<0.5?mix(uColA,violet,vMix*2.0):mix(violet,uColB,(vMix-0.5)*2.0);col=mix(col,vec3(1.0),smoothstep(0.16,0.0,d)*(0.35+vHi*0.4));
+        vec3 col=mix(uColA,uColB,vMix);col=mix(col,vec3(1.0),smoothstep(0.16,0.0,d)*(0.35+vHi*0.4));
         float a=glow*mix(1.0,0.42,vDust)*(1.0-0.6*vBack)*mix(1.0,0.4,uDim*(1.0-vHi));
         gl_FragColor=vec4(col*a,a);}`,
     transparent:true,depthWrite:false,blending:THREE.AdditiveBlending});

@@ -23,8 +23,8 @@
       cleanup = mountConstellation({
         THREE, stage, agents: JSON.parse(data.textContent).map((entry,index)=>[...entry,JSON.parse(document.getElementById('constellation-keywords')?.textContent || '[]')[index] || '']),
         getQuery: () => document.getElementById('agent-search')?.value || '',
-        colorA: palette.getPropertyValue('--indigo').trim(),
-        colorB: palette.getPropertyValue('--cyan').trim(),
+        colorA: palette.getPropertyValue('--green').trim(),
+        colorB: palette.getPropertyValue('--green-hover').trim(),
       });
       const canvas = stage.querySelector('canvas');
       if (!canvas) throw new Error('WebGL unavailable');
