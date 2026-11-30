@@ -1,0 +1,30 @@
+=== curl live agentindexed.com after builder v66 (2026-11-30T21:33:29Z); counts per page
+/agents/firebase-studio/  new 'Shutting down Mar 22, 2027'=1  old 'sunsets on Mar 22, 2027'=0
+/categories/no-code-builders/  new 'Shutting down Mar 22, 2027'=1  old 'sunsets on Mar 22, 2027'=0
+/search-index.json  new 'Shutting down Mar 22, 2027'=1  old 'sunsets on Mar 22, 2027'=0
+/agents/qodo/  new 'Paid (14-day trial)'=1  old '<p>Freemium</p>'=0
+/search-index.json  new 'Paid (14-day trial)'=1  old '<p>Freemium</p>'=0
+/search-index.json  qodo entry: "pricing":"Paid (14-day trial)"
+/agents/openai-agentkit/  'Agent Builder'=0  'Agent builder'(tag)=0  new 'Evals retires Nov 30, 2026.'=5
+/categories/no-code-builders/  'Agent Builder'=0  'Agent builder'(tag)=2  new 'Evals retires Nov 30, 2026.'=1
+/search-index.json  'Agent Builder'=2  'Agent builder'(tag)=0  new 'Evals retires Nov 30, 2026.'=2
+search-index openai-agentkit tags: "tags":["OpenAI","Evals"]
+/agents/chroma/ (skipped, unchanged) 'hosted cloud option'=0 'Replit'=0
+
+=== Rendered (Playwright) cards
+/agents/?q=firebase ["Firebase Studio firebase.studio → Web-based workspace for full-stack app development with Gemini AI and full-fidelity previews powered by cloud emulators. Shutting down Mar 22, 2027 App builder Google Gemini Last verified: Nov 2026 No-Code Builders"]
+/agents/?q=agentkit ["OpenAI AgentKit openai.com → OpenAI's toolkit for taking agents to production: embeddable ChatKit and reinforcement fine-tuning. Evals retires Nov 30, 2026. OpenAI Evals Last verified: Nov 2026 No-Code Builders"]
+/agents/?q=qodo ["Qodo qodo.ai → AI code review platform that reviews pull requests with codebase context to catch bugs, enforce standards and flag security issues. Code review AI code quality IDE extension Last verified: Nov 2026 Coding Agents"]
+/agents/?category=no-code-builders ["Firebase Studio firebase.studio → Web-based workspace for full-stack app development with Gemini AI and full-fidelity previews powered by cloud emulators. Shutting down Mar 22, 2027 App builder Google Gemini Last verified: Nov 2026 No-Code Builders","OpenAI AgentKit openai.com → OpenAI's toolkit for taking agents to production: embeddable ChatKit and reinforcement fine-tuning. Evals retires Nov 30, 2026. OpenAI Evals Last verified: Nov 2026 No-Code Builders"]
+page 4 ["Firebase Studio firebase.studio → Web-based workspace for full-stack app development with Gemini AI and full-fidelity previews powered by cloud emulators. Shutting down Mar 22, 2027 App builder Google Gemini Last verified: Nov 2026 No-Code Builders"]
+
+=== Snapshot diff vs pre-edit baseline (Cloudflare __CF$cv$params tokens ignored)
+CHANGED agents/firebase-studio/index.html
+CHANGED agents/openai-agentkit/index.html
+CHANGED agents/qodo/index.html
+CHANGED categories/no-code-builders/index.html
+CHANGED search-index.json
+254 before files 254 after files
+
+Remaining "Agent builder"/"Agent Builder" hits belong to other listings and were there before: /categories/no-code-builders/ tag on copilot-studio and gumloop (baseline had 3 incl. openai-agentkit, now 2); search-index "formerly Vertex AI Agent Builder" in gemini-agent-platform description + meta_description.
+Firebase card note: <p class="small muted"> (existing classes), 14px, rgb(156,174,163), 21px tall; Firebase card 362px vs 313px neighbours at 1440 (one extra line), its row-mate stretches to match; no overflow.

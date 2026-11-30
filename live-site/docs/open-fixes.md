@@ -28,3 +28,8 @@ Screenshots: %TEMP%\claude\e4e214b113ff8c95\486de27f-9881-4532-b61c-ab580a65af1a
 - Category intro/FAQ template for the other 12 categories.
 - No /best/ index page; "Guides" links go to the homepage block (/#guides).
 - Upgrade Listed -> Featured policy: not on /pricing/, so no FAQ on /submit/.
+
+## Listing card fixes 2026-11-30 (builder v66)
+- Done: Firebase Studio "Shutting down Mar 22, 2027" (listing + cards), Qodo "Paid (14-day trial)", OpenAI AgentKit Agent Builder mention and tag removed. Proof in docs/qa-2026-11-30-cards/.
+- Open: Chroma "now joining Replit" not applied; the text it was meant to replace ("with a hosted cloud option") is no longer on the site. Needs a wording decision (Chroma blog: signed a definitive agreement to join Replit, Oct 23, 2026; Chroma Cloud writes off Dec 7, reads off Dec 22, 2026).
+- Open: AgentKit still says "Evals retires Nov 30, 2026." and keeps the Evals tag; Evals shut down the same day (not requested).

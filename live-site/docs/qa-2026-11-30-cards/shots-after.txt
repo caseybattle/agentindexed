@@ -1,0 +1,10 @@
+after listing-firebase-studio desktop scrollWidth=1440 clientWidth=1440 hscroll=no overflowingEls=0
+after listing-qodo desktop scrollWidth=1440 clientWidth=1440 hscroll=no overflowingEls=0
+after listing-openai-agentkit desktop scrollWidth=1440 clientWidth=1440 hscroll=no overflowingEls=0
+after grid-no-code-builders desktop scrollWidth=1440 clientWidth=1440 hscroll=no overflowingEls=0
+after grid-coding-agents desktop scrollWidth=1440 clientWidth=1440 hscroll=no overflowingEls=0
+after listing-firebase-studio phone scrollWidth=390 clientWidth=390 hscroll=no overflowingEls=0
+after listing-qodo phone scrollWidth=390 clientWidth=390 hscroll=no overflowingEls=0
+after listing-openai-agentkit phone scrollWidth=390 clientWidth=390 hscroll=no overflowingEls=0
+after grid-no-code-builders phone scrollWidth=390 clientWidth=390 hscroll=no overflowingEls=0
+after grid-coding-agents phone scrollWidth=390 clientWidth=390 hscroll=no overflowingEls=0
