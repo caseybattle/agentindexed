@@ -26,7 +26,8 @@ Screenshots kept OUT of this public repo: C:\Users\casba\agentindexed-sc-2026-11
 ## Item 4: Header "List your agent" -> /submit/ - DONE
 - Before: header href=/checkout/featured/ on /, /categories/voice-agents/, /agents/vapi/, /submit/.
 - [x] Live header href=/submit/ on all 222 listings and /, /categories/voice-agents/, /categories/coding-agents/, /submit/, /best/ai-voice-agents/.
-- [x] /checkout/featured/ href counts dropped by exactly one (header): / 3->2, vapi 2->1, retell-ai 2->1, voice category 1->0. "Get Featured – $49" still on listings.
+- [x] /checkout/featured/ href counts dropped by exactly one (header): / 3->2, vapi 2->1, retell-ai 2->1, voice category 1->0. "Get Featured – $49" still on 221 of 222 listings; /agents/sim/ never had it (it is already a Featured listing).
+- [x] Independent read-only recheck by a second agent (curl, all 251 sitemap URLs): items 2-4 PASS, 16 QA PNGs and 7 Search Console shots present.
 
 ## QA
 - [x] Before/after full-page at 1440 and 390: voice-agents-category, listing-vapi, listing-retell-ai, home (this folder). No horizontal scroll on any (scrollWidth == clientWidth).
