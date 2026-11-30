@@ -1,6 +1,7 @@
 # Live site changelog
 
 ## 2026-11-30
+- SEO extras (Command Center ticket agentindexed-seo-extras, builder version 64): header "List your agent" button now goes to /submit/ (listing "Get Featured – $49" buttons unchanged); /categories/voice-agents/ gets "Want our picks? Read Best AI voice agent platforms in 2026" (same markup as coding-agents); the 14 listings in the voice guide get "Featured in: Best AI voice agent platforms in 2026" under "Last verified". Search Console: domain property already verified, sitemap Success (250 pages), /, /categories/coding-agents/ and /agents/vapi/ indexed; /best/ai-voice-agents/ was not on Google, indexing requested. QA in docs/qa-2026-11-30-extras/.
 - SEO fixes + 3 pages (Command Center ticket agentindexed-seo-fixes-publish, builder versions 56-63): new guide /best/ai-voice-agents/ (14 tools, in sitemap); /submit/ rewritten (promises match /pricing/ word for word: 24 h from complete details, 7-day money-back Featured only; "refund if declined" and upgrade FAQ dropped); /categories/coding-agents/ intro, how-to-choose, FAQ and related links (other 12 categories unchanged); "Guides" in main nav (/#guides) and homepage Guides block (4 best-of guides, weekly roundup, voice guide); category sidebar and Popular chips point to /categories/{slug}/, /agents/?category={slug} canonical points to /categories/{slug}/. QA screenshots in docs/qa-2026-11-30/.
 
 ## 2026-11-22

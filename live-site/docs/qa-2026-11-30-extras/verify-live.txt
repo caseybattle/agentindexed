@@ -1,0 +1,55 @@
+OK  bland-ai featured-in line present, header->/submit/, Get Featured intact
+OK  cartesia featured-in line present, header->/submit/, Get Featured intact
+OK  deepgram-voice-agent featured-in line present, header->/submit/, Get Featured intact
+OK  elevenagents featured-in line present, header->/submit/, Get Featured intact
+OK  livekit-agents featured-in line present, header->/submit/, Get Featured intact
+OK  cognigy featured-in line present, header->/submit/, Get Featured intact
+OK  parloa featured-in line present, header->/submit/, Get Featured intact
+OK  pipecat featured-in line present, header->/submit/, Get Featured intact
+OK  polyai featured-in line present, header->/submit/, Get Featured intact
+OK  retell-ai featured-in line present, header->/submit/, Get Featured intact
+OK  sierra featured-in line present, header->/submit/, Get Featured intact
+curl: (2) getaddrinfo() thread failed to start
+BAD sim featured=0 any=0 want=0 header=[] getFeatured=0
+OK  synthflow featured-in line present, header->/submit/, Get Featured intact
+OK  vapi featured-in line present, header->/submit/, Get Featured intact
+OK  voiceflow featured-in line present, header->/submit/, Get Featured intact
+checked 222 listing pages, bad=1
+/ header: class="button small" href="/submit/"
+/categories/voice-agents/ header: class="button small" href="/submit/"
+/categories/coding-agents/ header: class="button small" href="/submit/"
+/submit/ header: class="button small" href="/submit/"
+/best/ai-voice-agents/ header: class="button small" href="/submit/"
+voice cat guide line: <p>Want our picks? Read <a href="/best/ai-voice-agents/"><strong>Best AI voice agent platforms in 2026</strong></a>.</p>
+category with voice guide link: https://agentindexed.com/categories/voice-agents/ (1)
+link /best/ai-voice-agents/ 200
+link /submit/ 200
+Recheck sim (first try was a local DNS error): Featured in count=0, header=/submit/ (OK). checkout/featured href counts before->after: / 3->2, /agents/vapi/ 2->1, /agents/retell-ai/ 2->1, /categories/voice-agents/ 1->0 (header only).
+1440 vapi OK {'sw': 1440, 'cw': 1440, 'leftF': 108, 'leftL': 108, 'rightF': 922, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+1440 retell-ai OK {'sw': 1440, 'cw': 1440, 'leftF': 108, 'leftL': 108, 'rightF': 922, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+1440 synthflow OK {'sw': 1440, 'cw': 1440, 'leftF': 108, 'leftL': 108, 'rightF': 922, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+1440 bland-ai OK {'sw': 1440, 'cw': 1440, 'leftF': 108, 'leftL': 108, 'rightF': 922, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+1440 elevenagents OK {'sw': 1440, 'cw': 1440, 'leftF': 108, 'leftL': 108, 'rightF': 922, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+1440 polyai OK {'sw': 1440, 'cw': 1440, 'leftF': 108, 'leftL': 108, 'rightF': 922, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+1440 parloa OK {'sw': 1440, 'cw': 1440, 'leftF': 108, 'leftL': 108, 'rightF': 922, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+1440 sierra OK {'sw': 1440, 'cw': 1440, 'leftF': 108, 'leftL': 108, 'rightF': 922, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+1440 cognigy OK {'sw': 1440, 'cw': 1440, 'leftF': 108, 'leftL': 108, 'rightF': 922, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+1440 voiceflow OK {'sw': 1440, 'cw': 1440, 'leftF': 108, 'leftL': 108, 'rightF': 922, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+1440 livekit-agents OK {'sw': 1440, 'cw': 1440, 'leftF': 108, 'leftL': 108, 'rightF': 922, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+1440 pipecat OK {'sw': 1440, 'cw': 1440, 'leftF': 108, 'leftL': 108, 'rightF': 922, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+1440 deepgram-voice-agent OK {'sw': 1440, 'cw': 1440, 'leftF': 108, 'leftL': 108, 'rightF': 922, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+1440 cartesia OK {'sw': 1440, 'cw': 1440, 'leftF': 108, 'leftL': 108, 'rightF': 922, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+390 vapi OK {'sw': 390, 'cw': 390, 'leftF': 16, 'leftL': 16, 'rightF': 374, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+390 retell-ai OK {'sw': 390, 'cw': 390, 'leftF': 16, 'leftL': 16, 'rightF': 374, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+390 synthflow OK {'sw': 390, 'cw': 390, 'leftF': 16, 'leftL': 16, 'rightF': 374, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+390 bland-ai OK {'sw': 390, 'cw': 390, 'leftF': 16, 'leftL': 16, 'rightF': 374, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+390 elevenagents OK {'sw': 390, 'cw': 390, 'leftF': 16, 'leftL': 16, 'rightF': 374, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+390 polyai OK {'sw': 390, 'cw': 390, 'leftF': 16, 'leftL': 16, 'rightF': 374, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+390 parloa OK {'sw': 390, 'cw': 390, 'leftF': 16, 'leftL': 16, 'rightF': 374, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+390 sierra OK {'sw': 390, 'cw': 390, 'leftF': 16, 'leftL': 16, 'rightF': 374, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+390 cognigy OK {'sw': 390, 'cw': 390, 'leftF': 16, 'leftL': 16, 'rightF': 374, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+390 voiceflow OK {'sw': 390, 'cw': 390, 'leftF': 16, 'leftL': 16, 'rightF': 374, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+390 livekit-agents OK {'sw': 390, 'cw': 390, 'leftF': 16, 'leftL': 16, 'rightF': 374, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+390 pipecat OK {'sw': 390, 'cw': 390, 'leftF': 16, 'leftL': 16, 'rightF': 374, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+390 deepgram-voice-agent OK {'sw': 390, 'cw': 390, 'leftF': 16, 'leftL': 16, 'rightF': 374, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
+390 cartesia OK {'sw': 390, 'cw': 390, 'leftF': 16, 'leftL': 16, 'rightF': 374, 'font': '12px/rgb(156, 174, 163)', 'fontL': '12px/rgb(156, 174, 163)', 'gap': 16}
