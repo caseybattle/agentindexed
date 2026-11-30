@@ -1,5 +1,8 @@
 # Live site changelog
 
+## 2026-11-30
+- SEO fixes + 3 pages (Command Center ticket agentindexed-seo-fixes-publish, builder versions 56-63): new guide /best/ai-voice-agents/ (14 tools, in sitemap); /submit/ rewritten (promises match /pricing/ word for word: 24 h from complete details, 7-day money-back Featured only; "refund if declined" and upgrade FAQ dropped); /categories/coding-agents/ intro, how-to-choose, FAQ and related links (other 12 categories unchanged); "Guides" in main nav (/#guides) and homepage Guides block (4 best-of guides, weekly roundup, voice guide); category sidebar and Popular chips point to /categories/{slug}/, /agents/?category={slug} canonical points to /categories/{slug}/. QA screenshots in docs/qa-2026-11-30/.
+
 ## 2026-11-22
 - Colors reverted to the black + green system (violet/cyan was a misread, not requested); all content changes kept.
 - Redesign back to navy with indigo/violet/cyan (globe recoloured); builder sections: "Listed alongside" logo strip, "Building an agent?" benefits, downloadable badge, Recently added, 13 category tiles, claim box on every listing.

@@ -22,3 +22,10 @@ Builder: Casey's Chrome, chatgpt.com/c/6afb14de-2b74-83ea-ac35-42e932ce1acc (Sit
 - Host proper logos; four are upscaled 16-32px favicons.
 
 Screenshots: %TEMP%\claude\e4e214b113ff8c95\486de27f-9881-4532-b61c-ab580a65af1a\scratchpad\final\
+
+## Left out of the 2026-11-30 SEO publish (not approved yet)
+- "Read the guide" link on /categories/voice-agents/ and "Featured in: Best AI voice agent platforms" on the 14 listings (listing edits were out of scope).
+- Category intro/FAQ template for the other 12 categories.
+- Header "List your agent" button still goes to /checkout/featured/ (draft 01 suggested /submit/).
+- No /best/ index page; "Guides" links go to the homepage block (/#guides).
+- Upgrade Listed -> Featured policy: not on /pricing/, so no FAQ on /submit/.
